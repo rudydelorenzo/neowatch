@@ -1,4 +1,4 @@
-# neowatch
+# <img src="assets/neowatch.png" alt="neowatch">
 A lightweight ES6 and TypeScript compliant change-monitoring library.
 
 ## Installing
